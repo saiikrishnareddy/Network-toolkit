@@ -1,0 +1,3 @@
+# Optional: nicer cross-platform interface counters for the Network Monitor.
+# Without it the monitor falls back to /proc/net/dev (Linux only).
+psutil>=5.9
